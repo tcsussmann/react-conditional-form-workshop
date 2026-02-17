@@ -1,0 +1,31 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: ghostwhite;
+  color: midnightblue;
+}
+
+.page {
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid lightgray;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+input, select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid lightgray;
+}
